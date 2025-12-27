@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 180px 100px 100px;
+            gap: 5px;
+            margin: 5px;
+            align-items: center;
+
+
+        }
+
+        #inputbox,
+        #todo-date {
+            font-size: 14px;
+            padding: 5px 10px;
+            align-items: center;
+
+        }
+
+        .btntodo {
+            background-color: rgb(4, 39, 4);
+            border-radius: 5px;
+            padding: 6px 2px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .deletbtn {
+            background-color: rgb(65, 14, 14);
+            color: white;
+            font-weight: bold;
+            padding: 6px 2px;
+            border-radius: 5px;
+        }
+        .main{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <h1>To-do App</h1>
+        <div class="grid-container">
+            <Input id="inputbox" type="text" placeholder="Entre Your To-do here"></Input>
+            <input id="todo-date" type="date">
+            <button onclick="addtodO();" class="btntodo">Add</button>
+        </div>
+        <div class="todo-container grid-container"></div>
+    </div>
+
+    <script src="src.js"></script>
+
+</body>
+
+</html>
